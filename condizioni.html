@@ -1,94 +1,1016 @@
 <!DOCTYPE html>
 <html lang="it">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Condizioni contrattuali | Dinner in the Sky</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
-<style>
-:root{--logo-height:46px;--bg:#0a0305;--gold:#e0b765;--cream:#f7eddc;--serif:'Cormorant Garamond',Georgia,serif;--sans:'Jost',system-ui,sans-serif}
-*{box-sizing:border-box;margin:0;padding:0}
-body{font:300 1.02rem/1.75 var(--sans);color:var(--cream);min-height:100vh;background:radial-gradient(80% 50% at 85% 0,rgba(224,183,101,.18),transparent 70%),radial-gradient(70% 60% at 0 100%,#4a0f1e,transparent 70%),var(--bg)}
-a{color:var(--gold)}
-:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
-[hidden]{display:none!important}
-header{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px max(20px,3vw);border-bottom:1px solid rgba(224,183,101,.25)}
-header img{height:var(--logo-height);width:auto}
-header .back{text-decoration:none;font-size:.9rem}
-header .back:hover{text-decoration:underline}
-main{max-width:800px;margin:0 auto;padding:56px 24px 80px}
-h1{font:500 clamp(2.2rem,6vw,3.6rem)/1.05 var(--serif);margin-bottom:14px}
-h1 i{color:var(--gold)}
-.intro{opacity:.85;margin-bottom:34px;white-space:pre-line}
-details{border-top:1px solid rgba(224,183,101,.35);padding:16px 0}
-details:last-of-type{border-bottom:1px solid rgba(224,183,101,.35)}
-summary{cursor:pointer;font:500 1.35rem/1.3 var(--serif);list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}
-summary::after{content:"+";color:var(--gold);font-size:1.5rem;line-height:1}
-details[open] summary::after{content:"–"}
-details p{margin-top:10px;opacity:.88;white-space:pre-line}
-section.cl{margin-bottom:28px}
-section.cl h2{font:500 1.5rem/1.2 var(--serif);color:var(--gold);margin-bottom:6px}
-section.cl p{opacity:.88;white-space:pre-line}
-footer{text-align:center;padding:24px;font-size:.8rem;opacity:.6;border-top:1px solid rgba(255,255,255,.1)}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Condizioni generali di acquisto, emissione, consegna e utilizzo delle Gift Card Dinner in the Sky Italia.">
+  <meta name="theme-color" content="#101820">
+
+  <title>Condizioni Gift Card | Dinner in the Sky Italia</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg: #101820;
+      --accent: #2fa8dc;
+      --accent-h: #4dbbea;
+      --text: #ffffff;
+      --muted: rgba(255,255,255,.72);
+      --font: 'Montserrat', 'Helvetica Neue', Arial, sans-serif;
+      --border: rgba(255,255,255,.12);
+      --panel: rgba(5,7,10,.88);
+
+      /* =====================================================
+         SFONDO (stesse impostazioni della pagina index)
+         ===================================================== */
+      --top-image: url("IMG/Cena sospesa sul Natale di Roma.png");
+      --bg-zoom: 100;           /* 100 = immagine a tutta larghezza (più lontana); più alto = più vicina */
+      --bg-ratio: 16 / 9;       /* aggiornato in automatico dalle proporzioni reali dell'immagine */
+      --bg-min-height: 55vh;    /* altezza minima dello sfondo (utile su smartphone) */
+      --single-fade-start: 0%;  /* da dove inizia a sfumare (0% = bordo alto dell'immagine) */
+      --single-fade-end: 100%;  /* dove è completamente dissolta (100% = bordo basso dell'immagine) */
+      --single-fade-darkness: .45; /* ombreggiatura generale sull'immagine (0-1) */
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      background: #05070a;
+    }
+
+    body {
+      position: relative;
+      isolation: isolate;
+      min-height: 100vh;
+      font: 400 .92rem/1.7 var(--font);
+      color: var(--text);
+      background: var(--bg);
+      overflow-x: clip;
+    }
+
+    /* SFONDO: immagine a tutta larghezza che si dissolve
+       gradualmente dall'alto verso il basso nel colore di fondo */
+    body::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 50%;
+      width: calc(var(--bg-zoom) * 1%);
+      aspect-ratio: var(--bg-ratio);
+      min-height: var(--bg-min-height);
+      transform: translateX(-50%);
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(
+          rgba(0,0,0,var(--single-fade-darkness)),
+          rgba(0,0,0,var(--single-fade-darkness))
+        ),
+        var(--top-image);
+      background-position: center top;
+      background-size: cover;
+      background-repeat: no-repeat;
+
+      --fs: var(--single-fade-start);
+      --fe: var(--single-fade-end);
+      -webkit-mask-image: linear-gradient(to bottom,
+        #000 var(--fs),
+        rgba(0,0,0,.93) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.100),
+        rgba(0,0,0,.84) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.200),
+        rgba(0,0,0,.73) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.300),
+        rgba(0,0,0,.61) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.400),
+        rgba(0,0,0,.49) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.500),
+        rgba(0,0,0,.37) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.600),
+        rgba(0,0,0,.25) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.700),
+        rgba(0,0,0,.13) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.800),
+        rgba(0,0,0,.05) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.900),
+        transparent var(--fe));
+      mask-image: linear-gradient(to bottom,
+        #000 var(--fs),
+        rgba(0,0,0,.93) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.100),
+        rgba(0,0,0,.84) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.200),
+        rgba(0,0,0,.73) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.300),
+        rgba(0,0,0,.61) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.400),
+        rgba(0,0,0,.49) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.500),
+        rgba(0,0,0,.37) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.600),
+        rgba(0,0,0,.25) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.700),
+        rgba(0,0,0,.13) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.800),
+        rgba(0,0,0,.05) calc(var(--fs) + (var(--fe) - var(--fs)) * 0.900),
+        transparent var(--fe));
+    }
+
+    a {
+      color: inherit;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--accent);
+      outline-offset: 4px;
+    }
+
+    /* HEADER */
+
+    .page-header {
+      min-height: 310px;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 55px 22px 45px;
+      background: transparent;
+    }
+
+    .page-header img {
+      width: 185px;
+      max-width: 65%;
+      height: auto;
+      margin: 0 auto 30px;
+      filter: drop-shadow(0 2px 12px rgba(0,0,0,.55));
+    }
+
+    .eyebrow {
+      color: var(--accent);
+      font-size: .72rem;
+      font-weight: 600;
+      letter-spacing: .3em;
+      text-transform: uppercase;
+      margin-bottom: 15px;
+    }
+
+    .page-header h1 {
+      max-width: 950px;
+      font-size: clamp(1.6rem, 4.6vw, 3rem);
+      font-weight: 600;
+      line-height: 1.12;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      text-shadow: 0 4px 30px rgba(0,0,0,.6);
+      margin-bottom: 16px;
+    }
+
+    .page-header p {
+      max-width: 650px;
+      color: var(--muted);
+      font-size: 1rem;
+      text-shadow: 0 2px 14px rgba(0,0,0,.55);
+    }
+
+    /* CONTENUTO */
+
+    .page-container {
+      width: min(100% - 36px, 920px);
+      margin: 20px auto 55px;
+    }
+
+    .intro {
+      padding: 23px 27px;
+      margin-bottom: 22px;
+      background: rgba(5,7,10,.88);
+      border: 1px solid var(--border);
+      border-left: 3px solid var(--accent);
+    }
+
+    .intro p {
+      color: var(--muted);
+      font-size: .86rem;
+      margin: 0;
+    }
+
+    .terms-card {
+      padding: 42px 48px;
+      background: rgba(5,7,10,.70);
+      border: 1px solid rgba(255,255,255,.16);
+      box-shadow: 0 8px 35px rgba(0,0,0,.18);
+      backdrop-filter: blur(5px);
+    }
+
+    .terms-card h2 {
+      color: var(--text);
+      font-size: 1.08rem;
+      font-weight: 600;
+      line-height: 1.35;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+      margin: 38px 0 13px;
+      padding-bottom: 10px;
+      border-bottom: 1px solid rgba(47,168,220,.35);
+    }
+
+    .terms-card h2:first-child {
+      margin-top: 0;
+    }
+
+    .terms-card h3 {
+      color: var(--accent);
+      font-size: 1rem;
+      font-weight: 600;
+      margin: 24px 0 10px;
+    }
+
+    .terms-card p {
+      color: var(--muted);
+      font-size: .86rem;
+      margin: 0 0 14px;
+    }
+
+    .terms-card ul {
+      padding-left: 22px;
+      margin: 8px 0 18px;
+    }
+
+    .terms-card li {
+      color: var(--muted);
+      font-size: .86rem;
+      margin-bottom: 8px;
+      padding-left: 3px;
+    }
+
+    .terms-card strong {
+      color: var(--text);
+      font-weight: 600;
+    }
+
+    .terms-card a {
+      color: var(--accent);
+      text-decoration-color: var(--accent);
+      text-underline-offset: 3px;
+    }
+
+    .terms-card a:hover {
+      color: var(--accent-h);
+    }
+
+    /* AVVISI */
+
+    .notice {
+      background: rgba(47,168,220,.09);
+      border-left: 3px solid var(--accent);
+      padding: 18px 21px;
+      margin: 22px 0;
+    }
+
+    .notice p {
+      color: var(--text);
+      margin: 0;
+    }
+
+    /* DATI AZIENDALI */
+
+    .company-details {
+      background: rgba(255,255,255,.04);
+      padding: 24px 28px;
+      margin-top: 38px;
+      border-top: 2px solid var(--accent);
+    }
+
+    .company-details h3 {
+      color: var(--text);
+      font-size: 1rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      margin: 0 0 12px;
+    }
+
+    .company-details p {
+      color: var(--muted);
+      font-size: .82rem;
+      line-height: 1.8;
+      margin: 0;
+    }
+
+    /* LINK DI RITORNO */
+
+    .back-link {
+      display: inline-block;
+      margin-top: 28px;
+      padding-bottom: 5px;
+      color: var(--text);
+      font-size: .8rem;
+      font-weight: 600;
+      letter-spacing: .08em;
+      text-decoration: none;
+      text-transform: uppercase;
+      border-bottom: 1px solid var(--accent);
+      transition: color .2s;
+    }
+
+    .back-link:hover {
+      color: var(--accent);
+    }
+
+    /* FOOTER */
+
+    .page-footer {
+      background: #000;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      text-align: center;
+      padding: 25px 20px;
+      font-size: .76rem;
+    }
+
+    .page-footer p + p {
+      margin-top: 5px;
+    }
+
+    .page-footer a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+
+    .page-footer a:hover {
+      color: var(--accent-h);
+      text-decoration: underline;
+    }
+
+    /* MOBILE */
+
+    @media (max-width: 650px) {
+      .page-header {
+        min-height: 260px;
+        padding: 40px 20px 30px;
+      }
+
+      .page-header img {
+        width: 150px;
+        margin-bottom: 24px;
+      }
+
+      .page-header h1 {
+        font-size: clamp(1.45rem, 7vw, 2rem);
+      }
+
+      .page-header p {
+        font-size: .88rem;
+      }
+
+      .page-container {
+        width: min(100% - 24px, 920px);
+        margin: 12px auto 30px;
+      }
+
+      .intro {
+        padding: 19px 20px;
+      }
+
+      .terms-card {
+        padding: 28px 22px;
+      }
+
+      .terms-card h2 {
+        font-size: .96rem;
+        margin-top: 30px;
+      }
+
+      .terms-card p,
+      .terms-card li {
+        font-size: .82rem;
+      }
+
+      .company-details {
+        padding: 20px;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html {
+        scroll-behavior: auto;
+      }
+
+      .back-link {
+        transition: none;
+      }
+    }
+  </style>
 </head>
+
 <body>
-<header>
-  <a id="logoLink" hidden><img id="logo" alt=""></a>
-  <a class="back" id="torna"></a>
-</header>
-<main>
-  <h1 id="titolo"></h1>
-  <p class="intro" id="intro"></p>
-  <div id="contenuto"></div>
-</main>
-<footer id="copy"></footer>
 
-<!-- =====================================================================
-     IMPOSTAZIONI DELLA PAGINA: modifica SOLO tra gli apici.
-     Per aggiungere una voce, copia una riga { ... }, incollala sotto e separala con la virgola.
-     ===================================================================== -->
-<script>
-var PAGINA = {
-  logo:       "IMG/Logo Dinner in the Sky Italy_1.png",   /* "" = nessun logo */
-  logoAlt:    "Dinner in the Sky",
-  logoLink:   "index.html",
-  tornaTesto: "← Torna alla pagina principale",
-  tornaLink:  "index.html",
-  copyright:  "© 2026 DINNER IN THE SKY ITALIA SRL · Tutti i diritti riservati",
-  titoloPagina: "Condizioni contrattuali",
-  titolo: "Condizioni contrattuali",
-  intro:  "[Scrivi qui una breve introduzione, oppure lascia vuoto]",
-  sezioni: [
-    { t: "1. Oggetto",      p: "[Inserisci qui il testo]" },
-    { t: "2. Acquisto e consegna", p: "[Inserisci qui il testo]" },
-    { t: "3. Utilizzo e validità", p: "[Inserisci qui il testo]" },
-    { t: "4. Recesso e rimborsi",  p: "[Inserisci qui il testo]" },
-    { t: "5. Contatti",     p: "[Inserisci qui il testo]" }
-  ]
-};
+  <header class="page-header">
+    <a href="index.html" aria-label="Torna alla pagina Gift Card">
+      <img
+        src="IMG/Logo Dinner in the Sky Italy_1.png"
+        alt="Dinner in the Sky Italia"
+      >
+    </a>
 
-(function(){
-  var P=PAGINA,$=function(id){return document.getElementById(id)};
-  document.title=P.titoloPagina+' | Dinner in the Sky';
-  $('titolo').textContent=P.titolo;
-  $('intro').textContent=P.intro||'';
-  $('copy').textContent=P.copyright;
-  var t=$('torna');t.textContent=P.tornaTesto;t.href=P.tornaLink;
-  if(P.logo){var i=$('logo'),w=$('logoLink');i.onerror=function(){w.hidden=true};i.onload=function(){w.hidden=false};i.alt=P.logoAlt;w.href=P.logoLink;i.src=P.logo}
-  var box=$('contenuto');
-  (P.faq||[]).forEach(function(q){
-    var d=document.createElement('details'),s=document.createElement('summary'),p=document.createElement('p');
-    s.textContent=q.d;p.textContent=q.r;d.appendChild(s);d.appendChild(p);box.appendChild(d)
-  });
-  (P.sezioni||[]).forEach(function(q){
-    var s=document.createElement('section'),h=document.createElement('h2'),p=document.createElement('p');
-    s.className='cl';h.textContent=q.t;p.textContent=q.p;s.appendChild(h);s.appendChild(p);box.appendChild(s)
-  });
-})();
-</script>
+    <div class="eyebrow">Dinner in the Sky Italia</div>
+
+    <h1>Condizioni generali di acquisto e utilizzo</h1>
+
+    <p>Gift Card Dinner in the Sky</p>
+  </header>
+
+  <main class="page-container">
+
+    <div class="intro">
+      <p>
+        Le presenti condizioni disciplinano l'acquisto, l'emissione,
+        la consegna e l'utilizzo delle Gift Card Dinner in the Sky.
+        L'acquirente è invitato a leggerle attentamente prima di
+        completare l'ordine. Le condizioni relative allo svolgimento
+        dell'esperienza si applicano anche al beneficiario al momento
+        della prenotazione e della partecipazione all'evento.
+      </p>
+    </div>
+
+    <article class="terms-card">
+
+      <h2>1. Identità del venditore e organizzatore</h2>
+
+      <p>
+        La vendita delle Gift Card è effettuata da
+        <strong>DINNER IN THE SKY ITALIA SRL</strong>, con sede in
+        Via Pomarico 58, 00178 Roma (RM), Partita IVA 18589811001,
+        di seguito denominata "Venditore" o "Società".
+      </p>
+
+      <p>
+        L'organizzazione e lo svolgimento delle esperienze Dinner in
+        the Sky Italia sono indicati nella documentazione e nelle
+        comunicazioni ufficiali relative ai singoli eventi.
+        La pagina ufficiale dei Termini e Condizioni identifica
+        DINNER IN THE SKY ITALIA SRL quale organizzatore dell'evento.
+      </p>
+
+      <p>
+        Per informazioni e assistenza relative alle Gift Card è
+        possibile utilizzare i recapiti riportati in fondo alla
+        presente pagina.
+      </p>
+
+
+      <h2>2. Oggetto e caratteristiche della Gift Card</h2>
+
+      <p>
+        La Gift Card Dinner in the Sky è un titolo digitale
+        acquistabile online, avente il valore indicato al momento
+        dell'acquisto, utilizzabile per accedere alle esperienze
+        Dinner in the Sky secondo le modalità e le condizioni
+        applicabili al momento della prenotazione.
+      </p>
+
+      <p>
+        La Gift Card non costituisce una prenotazione per una
+        specifica data, orario o location. Il beneficiario dovrà
+        effettuare una prenotazione separata attraverso i canali
+        messi a disposizione dalla Società.
+      </p>
+
+      <p>
+        La possibilità di utilizzare la Gift Card è subordinata
+        alla disponibilità delle date, degli orari, dei pacchetti
+        e dei posti disponibili per le esperienze proposte.
+      </p>
+
+
+      <h2>3. Modalità di acquisto</h2>
+
+      <p>
+        L'acquisto avviene attraverso il sito ufficiale o gli altri
+        canali di vendita indicati dalla Società.
+      </p>
+
+      <p>
+        Durante la procedura l'acquirente dovrà selezionare il valore
+        della Gift Card, inserire i dati richiesti e indicare
+        l'indirizzo e-mail per la consegna, verificando attentamente
+        la correttezza delle informazioni fornite.
+      </p>
+
+      <p>
+        Il contratto di acquisto si intende concluso con il
+        completamento della procedura d'ordine e la conferma
+        del pagamento.
+      </p>
+
+      <p>
+        La conferma dell'ordine sarà trasmessa all'indirizzo e-mail
+        indicato dall'acquirente.
+      </p>
+
+
+      <h2>4. Prezzi e modalità di pagamento</h2>
+
+      <p>
+        Il prezzo della Gift Card è quello indicato durante la
+        procedura di acquisto. Eventuali costi aggiuntivi, ove
+        previsti, saranno comunicati prima della conferma
+        dell'ordine.
+      </p>
+
+      <p>
+        Il pagamento deve essere effettuato mediante uno dei
+        sistemi disponibili sul sito. L'emissione della Gift Card
+        è subordinata alla corretta ricezione del pagamento.
+      </p>
+
+
+      <h2>5. Promozioni e non cumulabilità degli sconti</h2>
+
+      <p>
+        Le promozioni, gli sconti e le offerte speciali applicabili
+        all'acquisto delle Gift Card Dinner in the Sky
+        <strong>non sono cumulabili tra loro</strong>, salvo diversa
+        indicazione espressa della Società.
+      </p>
+
+      <p>
+        In caso di contemporanea disponibilità di più promozioni,
+        l'acquirente potrà usufruire esclusivamente della promozione
+        scelta o applicata al momento dell'acquisto.
+      </p>
+
+      <p>
+        Le promozioni pubblicate successivamente all'acquisto non
+        potranno essere applicate retroattivamente a ordini già
+        conclusi, né potranno essere richiesti ricalcoli del prezzo
+        sulla base di offerte successive.
+      </p>
+
+
+      <h2>6. Emissione e consegna digitale</h2>
+
+      <p>
+        La Gift Card viene emessa in formato digitale e trasmessa
+        tramite e-mail all'indirizzo indicato durante l'acquisto.
+      </p>
+
+      <p>L'acquirente può scegliere tra le seguenti modalità:</p>
+
+      <ul>
+        <li>
+          ricezione immediata della Gift Card al proprio indirizzo e-mail;
+        </li>
+        <li>
+          invio programmato della Gift Card all'indirizzo e-mail
+          del destinatario, selezionando la data e l'orario desiderati.
+        </li>
+      </ul>
+
+      <p>
+        In caso di invio programmato, il sistema provvederà a
+        trasmettere la Gift Card nella data e nell'orario selezionati.
+        Gli orari sono riferiti al fuso orario italiano
+        (Europe/Rome).
+      </p>
+
+      <p>
+        L'acquirente è responsabile della correttezza dell'indirizzo
+        e-mail del destinatario e dei dati inseriti durante
+        l'acquisto.
+      </p>
+
+      <p>
+        Qualora la Gift Card non risulti ricevuta, l'acquirente o
+        il destinatario potranno contattare l'assistenza per
+        richiedere una verifica dell'invio e, ove possibile,
+        il reinvio del titolo.
+      </p>
+
+      <p>
+        La programmazione dell'invio non modifica la data di
+        conclusione del contratto di acquisto né gli eventuali
+        diritti riconosciuti dalla normativa applicabile.
+      </p>
+
+
+      <h2>7. Validità della Gift Card</h2>
+
+      <p>
+        La Gift Card ha una validità di
+        <strong>18 mesi dalla data di invio al destinatario</strong>.
+      </p>
+
+      <p>
+        In caso di invio immediato, la validità decorre dalla data
+        di invio. In caso di invio programmato, la validità decorre
+        dalla data in cui il sistema effettua l'invio programmato.
+      </p>
+
+      <p>
+        La data di scadenza è indicata sulla Gift Card o nella
+        comunicazione e-mail che la accompagna.
+      </p>
+
+      <p>
+        Il beneficiario è invitato a effettuare la prenotazione
+        con adeguato anticipo rispetto alla scadenza, tenendo conto
+        della disponibilità delle esperienze e delle date proposte.
+      </p>
+
+      <p>
+        Trascorso il periodo di validità, la Gift Card non potrà
+        essere utilizzata, fatti salvi gli eventuali diritti
+        inderogabili riconosciuti dalla normativa applicabile.
+      </p>
+
+
+      <h2>8. Utilizzo della Gift Card</h2>
+
+      <p>
+        Per utilizzare la Gift Card, il beneficiario dovrà seguire
+        le istruzioni riportate sul titolo digitale e sul sito
+        ufficiale Dinner in the Sky.
+      </p>
+
+      <p>
+        La Gift Card potrà essere utilizzata esclusivamente secondo
+        le caratteristiche e le modalità indicate al momento
+        dell'acquisto.
+      </p>
+
+      <p>
+        Qualora il prezzo dell'esperienza scelta sia superiore
+        al valore della Gift Card, l'eventuale differenza dovrà
+        essere corrisposta dal beneficiario secondo le modalità
+        comunicate durante la prenotazione.
+      </p>
+
+      <p>
+        La disponibilità della Gift Card non garantisce
+        automaticamente la disponibilità di una determinata data,
+        location o pacchetto.
+      </p>
+
+
+      <h2>9. Rimborsi e diritto di recesso</h2>
+
+      <p>
+        Le Gift Card Dinner in the Sky, una volta acquistate ed
+        emesse, <strong>non sono rimborsabili</strong>, né
+        totalmente né parzialmente, salvo i casi in cui il rimborso
+        sia previsto da disposizioni inderogabili di legge.
+      </p>
+
+      <p>
+        Non è pertanto possibile richiedere il rimborso del valore
+        della Gift Card in caso di ripensamento, mancato utilizzo
+        entro il periodo di validità o impossibilità del beneficiario
+        di usufruirne per motivi personali, fatti salvi i diritti
+        inderogabili riconosciuti al consumatore.
+      </p>
+
+      <p>
+        Resta fermo il diritto di recesso eventualmente spettante
+        al consumatore ai sensi degli articoli 52 e seguenti del
+        D.Lgs. 206/2005 (Codice del Consumo), ove applicabile.
+        L'eventuale applicabilità delle eccezioni previste
+        dall'articolo 59 dovrà essere valutata in relazione alla
+        natura concreta del prodotto e del servizio acquistato.
+      </p>
+
+      <div class="notice">
+        <p>
+          Le presenti condizioni non intendono escludere o limitare
+          i diritti inderogabili riconosciuti al consumatore dalla
+          normativa vigente.
+        </p>
+      </div>
+
+
+      <h2>10. Prenotazione dell'esperienza</h2>
+
+      <p>
+        Il beneficiario dovrà prenotare la propria partecipazione
+        attraverso i canali ufficiali indicati dalla Società.
+        La prenotazione sarà confermata in base alla disponibilità
+        effettiva dei posti.
+      </p>
+
+      <p>
+        Una volta effettuata la prenotazione, il beneficiario
+        dovrà conservare la relativa conferma e presentarla
+        il giorno dell'evento.
+      </p>
+
+      <p>
+        Per le prenotazioni effettuate utilizzando una Gift Card,
+        si applicano le condizioni operative e organizzative
+        comunicate al momento della prenotazione, oltre alle
+        disposizioni pertinenti dei Termini e Condizioni ufficiali
+        Dinner in the Sky Italia.
+      </p>
+
+
+      <h2>11. Modifiche, cancellazioni e condizioni meteorologiche</h2>
+
+      <p>
+        Lo svolgimento dell'esperienza Dinner in the Sky è
+        subordinato alle condizioni meteorologiche e ai requisiti
+        di sicurezza necessari per il funzionamento della
+        piattaforma.
+      </p>
+
+      <p>
+        In caso di leggera pioggia, la piattaforma potrà comunque
+        essere sollevata e l'esperienza potrà essere garantita,
+        secondo le valutazioni operative e di sicurezza.
+      </p>
+
+      <p>
+        Potranno verificarsi ritardi o cancellazioni del
+        sollevamento della piattaforma in presenza di vento
+        superiore a 6,5 m/s, temporali o altre condizioni
+        atmosferiche avverse che possano compromettere
+        lo svolgimento in sicurezza dell'esperienza.
+      </p>
+
+      <p>
+        In caso di condizioni meteorologiche avverse che
+        impediscano lo svolgimento dell'esperienza nella data
+        prevista, la partecipazione potrà essere riprogrammata
+        per una nuova data senza costi aggiuntivi, secondo
+        le modalità comunicate dall'organizzazione.
+      </p>
+
+      <p>
+        La nuova data, il pacchetto, l'orario e la location
+        saranno individuati dall'organizzazione sulla base
+        delle esigenze logistiche e della disponibilità.
+      </p>
+
+      <p>
+        In caso di cancellazione di un evento già prenotato,
+        potrà essere rilasciato un voucher del valore dell'intera
+        somma della prenotazione effettuata, utilizzabile per
+        un successivo evento secondo le condizioni comunicate
+        dall'organizzazione. Il voucher rilasciato a seguito
+        della cancellazione di una prenotazione è distinto
+        dalla Gift Card originariamente acquistata.
+      </p>
+
+      <p>
+        Le modalità di riprogrammazione e l'eventuale emissione
+        di voucher sono applicate nel rispetto dei diritti
+        inderogabili riconosciuti al consumatore dalla legge.
+      </p>
+
+
+      <h2>12. Modifiche logistiche e organizzative</h2>
+
+      <p>
+        L'organizzazione si riserva la possibilità di modificare
+        date, orari o location degli eventi, dandone comunicazione
+        agli interessati attraverso i recapiti disponibili.
+      </p>
+
+      <p>
+        Tali variazioni possono essere determinate da motivi
+        logistici, autorizzativi, organizzativi, di sicurezza,
+        sanitari o da altre esigenze operative.
+      </p>
+
+      <p>
+        In caso di modifiche che incidano su una prenotazione
+        già confermata, saranno comunicate le modalità
+        applicabili per la riprogrammazione o per la gestione
+        della partecipazione, nel rispetto della normativa vigente.
+      </p>
+
+
+      <h2>13. Trasferibilità della prenotazione</h2>
+
+      <p>
+        Qualora il beneficiario non possa partecipare all'evento
+        prenotato, la prenotazione potrà essere trasferita
+        a un'altra persona secondo le modalità previste
+        dai Termini e Condizioni ufficiali.
+      </p>
+
+      <p>
+        Per richiedere il trasferimento è necessario inviare
+        una comunicazione scritta all'indirizzo
+        <a href="mailto:supporto@dinnerinthesky.it">supporto@dinnerinthesky.it</a>,
+        utilizzando l'indirizzo e-mail con cui è stato effettuato
+        l'acquisto e specificando i dati della persona
+        a cui si intende cedere il posto.
+      </p>
+
+      <p>
+        La persona designata dovrà presentarsi il giorno
+        dell'evento con la lettera di autorizzazione e una copia
+        del documento d'identità dell'intestatario originale
+        della prenotazione, secondo le indicazioni ricevute.
+      </p>
+
+      <p>
+        La trasferibilità della prenotazione non comporta
+        automaticamente la modifica delle condizioni di validità
+        della Gift Card originaria.
+      </p>
+
+
+      <h2>14. Requisiti di partecipazione e sicurezza</h2>
+
+      <p>
+        L'esperienza Dinner in the Sky è riservata a ospiti
+        di età superiore ai 6 anni.
+      </p>
+
+      <p>
+        Il peso massimo consentito per ciascun partecipante
+        è di 130 kg. Il personale qualificato verificherà
+        che la cintura di sicurezza sia correttamente chiusa.
+      </p>
+
+      <p>
+        Qualora non sussistano le condizioni necessarie per
+        partecipare in sicurezza, l'organizzazione potrà
+        non consentire l'accesso alla piattaforma.
+      </p>
+
+      <p>
+        Per ragioni di sicurezza non è consentito portare
+        borse a bordo della piattaforma.
+      </p>
+
+      <p>
+        Il partecipante è tenuto a rispettare le istruzioni
+        del personale e tutte le indicazioni di sicurezza
+        comunicate prima e durante l'esperienza.
+      </p>
+
+
+      <h2>15. Puntualità e presentazione all'evento</h2>
+
+      <p>
+        È necessario presentarsi presso la location dell'evento
+        almeno <strong>40 minuti prima</strong> dell'orario
+        previsto per il pacchetto acquistato, salvo diverse
+        indicazioni comunicate dall'organizzazione.
+      </p>
+
+      <p>
+        In caso di ritardo, qualora la piattaforma sia già stata
+        sollevata, non sarà possibile interrompere o modificare
+        lo svolgimento dell'esperienza per consentire l'accesso
+        al partecipante.
+      </p>
+
+      <p>
+        Il mancato rispetto dell'orario di presentazione può
+        comportare la perdita della possibilità di partecipare
+        all'evento prenotato, secondo le condizioni applicabili
+        alla prenotazione e nel rispetto della normativa vigente.
+      </p>
+
+
+      <h2>16. Modalità di pagamento della prenotazione</h2>
+
+      <p>
+        Per le prenotazioni non effettuate mediante utilizzo
+        integrale di una Gift Card, è richiesto il pagamento
+        anticipato dell'intero importo dell'esperienza,
+        secondo le modalità indicate durante la procedura
+        di prenotazione.
+      </p>
+
+      <p>
+        Qualora il valore della Gift Card non copra interamente
+        il prezzo dell'esperienza selezionata, l'eventuale
+        differenza dovrà essere corrisposta dal beneficiario
+        prima della conferma della prenotazione.
+      </p>
+
+
+      <h2>17. Diritto di ammissione</h2>
+
+      <p>
+        L'organizzazione si riserva il diritto di ammissione
+        all'evento, in particolare per ragioni di sicurezza,
+        rispetto delle regole di partecipazione e tutela
+        degli ospiti e del personale.
+      </p>
+
+
+      <h2>18. Trattamento dei dati personali</h2>
+
+      <p>
+        I dati personali forniti durante l'acquisto e la consegna
+        della Gift Card sono trattati nel rispetto del
+        Regolamento UE 2016/679 (GDPR) e della normativa
+        nazionale applicabile.
+      </p>
+
+      <p>
+        Le informazioni relative alle finalità, alle modalità
+        del trattamento, ai tempi di conservazione e ai diritti
+        degli interessati sono riportate nell'informativa
+        privacy pubblicata sul sito ufficiale.
+      </p>
+
+
+      <h2>19. Legge applicabile e foro competente</h2>
+
+      <p>
+        Le presenti condizioni sono disciplinate dalla legge
+        italiana.
+      </p>
+
+      <p>
+        Per le controversie con consumatori, la competenza
+        giurisdizionale e territoriale è determinata dalle
+        disposizioni inderogabili previste dalla normativa
+        applicabile, incluso il Codice del Consumo.
+      </p>
+
+
+      <h2>20. Disposizioni finali</h2>
+
+      <p>
+        Le presenti condizioni si applicano agli acquisti
+        di Gift Card effettuati a partire dalla loro
+        pubblicazione, fatti salvi gli eventuali diritti
+        già maturati e le disposizioni inderogabili di legge.
+      </p>
+
+      <p>
+        Eventuali modifiche o aggiornamenti saranno pubblicati
+        sul sito ufficiale. Le condizioni applicabili al
+        singolo acquisto sono quelle rese disponibili
+        all'acquirente prima della conclusione dell'ordine.
+      </p>
+
+      <p>
+        L'eventuale invalidità o inefficacia di una singola
+        disposizione non comporta l'invalidità delle restanti
+        clausole, che continueranno ad avere efficacia
+        nei limiti consentiti dalla legge.
+      </p>
+
+
+      <div class="company-details">
+        <h3>DINNER IN THE SKY ITALIA SRL</h3>
+
+        <p>
+          Via Pomarico 58, 00178 Roma (RM)<br>
+          P. IVA 18589811001<br>
+          E-mail:
+          <a href="mailto:supporto@dinnerinthesky.it">
+            supporto@dinnerinthesky.it
+          </a><br>
+          Telefono:
+          <a href="tel:+393427982112">
+            +39 342 798 2112
+          </a>
+        </p>
+      </div>
+
+      <a class="back-link" href="index.html">
+        ← Torna alla pagina Gift Card
+      </a>
+
+    </article>
+  </main>
+
+  <footer class="page-footer">
+    <p>© Dinner in the Sky Italia – Tutti i diritti riservati</p>
+
+    <p>
+      <a href="index.html">Gift Card Dinner in the Sky</a>
+      &nbsp; | &nbsp;
+      <a href="https://www.dinnerinthesky.it/terminiecondizioni">
+        Termini e condizioni dell'esperienza
+      </a>
+    </p>
+  </footer>
+
+  <script>
+    /* Adatta lo sfondo alle proporzioni reali dell'immagine
+       (stessa logica della pagina index) */
+    (function(){
+      var img = new Image();
+      img.onload = function(){
+        if(img.naturalWidth && img.naturalHeight){
+          document.documentElement.style.setProperty(
+            "--bg-ratio",
+            img.naturalWidth + " / " + img.naturalHeight
+          );
+        }
+      };
+      img.src = "IMG/Cena sospesa sul Natale di Roma.png";
+    })();
+  </script>
+
 </body>
 </html>
+
+
+
+
